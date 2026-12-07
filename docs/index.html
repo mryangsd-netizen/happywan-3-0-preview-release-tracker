@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HappyWan 3.0 Preview Technical Release Tracker: Multi-Reference Control &amp; Live Engine Routing Guide</title>
+  <meta name="description" content="HappyWan 3.0 Preview Studio running live HappyHorse 1.0 and Wan 2.7/2.6 engines with native audio sync and up to 9 references." />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "HappyWan 3.0", "applicationCategory": "MultimediaApplication", "operatingSystem": "Web Browser", "url": "https://happywan3.com/", "description": "HappyWan 3.0 Preview Studio running live HappyHorse 1.0 and Wan 2.7/2.6 engines with native audio sync and up to 9 references."}</script>
+  <style>
+    body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;max-width:860px;margin:0 auto;padding:32px 20px;line-height:1.7;color:#111827;background:#fafafa}
+    header{background:#0f172a;color:#f8fafc;padding:28px 32px;border-radius:14px;margin-bottom:28px}
+    header h1{margin:0 0 10px;font-size:28px;line-height:1.25}
+    header p{margin:0 0 16px;color:#cbd5e1}
+    .cta{display:inline-block;background:#f59e0b;color:#0f172a;font-weight:700;padding:10px 18px;border-radius:8px;text-decoration:none}
+    main{background:#fff;padding:28px 32px;border-radius:14px;border:1px solid #e5e7eb}
+    h2{margin-top:26px;color:#0f172a;border-bottom:1px solid #e5e7eb;padding-bottom:6px}
+    a{color:#2563eb}
+    code{background:#f1f5f9;padding:2px 6px;border-radius:4px;font-size:0.92em}
+    footer{margin-top:24px;font-size:13px;color:#64748b;text-align:center}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HappyWan 3.0 Preview Technical Release Tracker: Multi-Reference Control &amp; Live Engine Routing Guide</h1>
+    <p>HappyWan 3.0 Preview Studio running live HappyHorse 1.0 and Wan 2.7/2.6 engines with native audio sync and up to 9 references.</p>
+    <a class="cta" href="https://happywan3.com/" target="_blank" rel="noopener">Launch HappyWan 3.0 Studio &rarr;</a>
+  </header>
+  <main>
+    <p><a href="https://happywan3.com/" target="_blank" rel="noopener">HappyWan 3.0</a> is an independent third-party AI video studio delivering a live preview slot and release tracker for advanced video generation. This guide covers the technical workflow for multi-reference control (up to 9 assets), first/last frame locking, and live engine routing across HappyHorse 1.0 and Wan 2.7 / Wan 2.6 engines.</p>
+<h2>Live Engine Routing &amp; Release Tracker</h2>
+<p>The HappyWan 3.0 Preview slot routes requests through two live engines: <strong>HappyHorse 1.0</strong> and <strong>Wan 2.7 / Wan 2.6</strong>. The release tracker at <a href="https://happywan3.com/happywan-3-0-release-tracker" target="_blank" rel="noopener">happywan3.com/happywan-3-0-release-tracker</a> provides real-time status on engine availability, version updates, and queue depth. Use this tracker to select the optimal engine for your generation task.</p>
+<h2>Multi-Reference Control Workflow (Up to 9 Assets)</h2>
+<p>HappyWan 3.0 supports up to 9 reference assets (images or short video clips) for precise style, motion, and composition control. Follow this technical workflow:</p>
+<p>1. <strong>Prepare Reference Assets</strong>: Use the built-in <strong>Frame Extractor</strong> to pull key frames from existing video, or the <strong>GIF to Video</strong> tool to convert animated GIFs into reference clips. Ensure each asset is under 10 MB and in PNG, JPG, or MP4 format.</p>
+<p>2. <strong>Upload to Preview Slot</strong>: Access the HappyWan 3.0 Preview slot at the main studio page. Upload up to 9 reference assets. The system will analyze each for color palette, motion vectors, and subject identity.</p>
+<p>3. <strong>Set First/Last Frame Locking</strong>: For temporal consistency, enable first/last frame locking. This forces the generated video to start with your first reference frame and end with your last reference frame, creating a seamless loop or narrative arc.</p>
+<p>4. <strong>Select Engine &amp; Generate</strong>: Choose between HappyHorse 1.0 (optimized for fast previews) or Wan 2.7 / Wan 2.6 (higher fidelity). Set output to 1080p MP4 with native audio synchronization. Click generate—credits are billed per second.</p>
+<h2>Prompt Examples for Multi-Reference Control</h2>
+<p><strong>Example 1: Style Transfer with 3 References</strong></p>
+<p>```</p>
+<p>References: [portrait_style.jpg], [texture_overlay.png], [color_palette.jpg]</p>
+<p>Prompt: &quot;Cinematic scene with consistent lighting and texture from references. First frame locks to portrait_style.jpg, last frame locks to color_palette.jpg.&quot;</p>
+<p>Engine: Wan 2.7 | Output: 1080p MP4 with audio</p>
+<p>```</p>
+<p><strong>Example 2: Character Animation with 9 References</strong></p>
+<p>```</p>
+<p>References: [character_pose_1.png], [character_pose_2.png], ..., [character_pose_9.png]</p>
+<p>Prompt: &quot;Smooth character animation transitioning through all reference poses. Maintain facial features and clothing details across frames.&quot;</p>
+<p>Engine: HappyHorse 1.0 | Output: 1080p MP4 with audio</p>
+<p>```</p>
+<h2>Specification Comparison Table</h2>
+<h2>Credit System &amp; Pricing</h2>
+<p>HappyWan 3.0 uses a transparent per-second billing model. Start with the $20/mo plan (900 credits) and add $19.99 top-up packs as needed. Credits are deducted only for successful generations. Visit <a href="https://happywan3.com/pricing" target="_blank" rel="noopener">happywan3.com/pricing</a> for full plan details.</p>
+<h2>Technical Notes</h2>
+<ul>
+<li><strong>Frame Extractor</strong>: Pulls key frames from uploaded video for use as references. Supports MP4 and MOV input.</li>
+<li><strong>GIF to Video</strong>: Converts animated GIFs into MP4 reference clips with frame-by-frame extraction.</li>
+<li><strong>Engine Routing</strong>: The release tracker shows which engine is live. Switch between HappyHorse 1.0 and Wan 2.7 / Wan 2.6 based on your priority (speed vs. quality).</li>
+</ul>
+<h2>About HappyWan 3.0</h2>
+<p>HappyWan 3.0 is an independent third-party AI video studio that provides a live preview slot and release tracker for advanced video generation. It is not affiliated with Alibaba or Tongyi Lab. For media inquiries or creator partnerships, contact <strong>press@happywan3.com</strong>.</p>
+  </main>
+  <footer>
+    Independent technical guide for <a href="https://happywan3.com/">HappyWan 3.0</a> &middot; Contact: press@happywan3.com
+  </footer>
+</body>
+</html>
