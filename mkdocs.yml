@@ -1,0 +1,5 @@
+site_name: "HappyWan 3.0 Technical Documentation"
+site_url: "https://happywan3.com/"
+docs_dir: rtd-docs
+nav:
+  - Overview: index.md
