@@ -1,0 +1,38 @@
+{
+  "brand": "HappyWan 3.0",
+  "homepage": "https://happywan3.com/",
+  "engines": "HappyHorse 1.0 and Wan 2.7 / Wan 2.6 live engines in the HappyWan 3.0 Preview slot",
+  "verified_specs": [
+    "Independent third-party studio (not affiliated with Alibaba or Tongyi Lab) with live release tracking",
+    "Supports multi-reference control (up to 9 reference assets) and first/last frame locking",
+    "1080p MP4 output with native audio synchronization",
+    "Per-second transparent credit billing from $20/mo (900 credits) and $19.99 top-up packs",
+    "Built-in Frame Extractor and GIF to Video workflow tools"
+  ],
+  "sample_prompts": [
+    {
+      "name": "Cinematic Push-In",
+      "mode": "text-to-video",
+      "resolution": "1080p",
+      "duration_sec": 6,
+      "audio": true,
+      "prompt": "Slow dolly-in across a sunlit coastal studio desk, gentle ocean breeze moving linen curtains, crisp ambient waves and soft room tone, natural 35mm film color"
+    },
+    {
+      "name": "Product Still Animation",
+      "mode": "image-to-video",
+      "resolution": "1080p",
+      "duration_sec": 5,
+      "audio": true,
+      "prompt": "Subtle orbital camera glide around the hero subject, soft studio rim light reflections, crisp minimal mechanical ambience, smooth steady motion"
+    },
+    {
+      "name": "Keyframe Transition",
+      "mode": "first-last-frame",
+      "resolution": "1080p",
+      "duration_sec": 8,
+      "audio": true,
+      "prompt": "Smooth unbroken transition from dusk city rooftop to illuminated night skyline, gradual warm tungsten glow, subtle urban wind soundscape"
+    }
+  ]
+}
